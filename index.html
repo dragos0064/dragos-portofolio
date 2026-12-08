@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dragos Rudencu Portfolio</title>
-<meta name="claude:search" content="A dark one-page portfolio for a video editor who makes AI video ads for e-commerce brands. A short bio, a strengths paragraph and stat chips sit above a work list grouped by brand and product, where each ad card plays the full video with buttons to switch between its three hook variations, plus format and hooks. Minimal dark layout with a teal accent and tilting 3D cards, like a freelancer ad portfolio or CV site.">
+<meta name="claude:search" content="A dark one-page portfolio for a video editor who makes AI video ads for e-commerce brands. A short bio, a strengths paragraph and stat chips sit above a work list grouped by brand and product, where each ad card plays the full video with buttons to switch between its three hook variations, plus format and hooks. Minimal dark layout with a bright red accent and tilting 3D cards, like a freelancer ad portfolio or CV site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -13,9 +13,9 @@
    PICTURE: the ad cards themselves, a 9:16 frame beside its numbers, tilting in 3D
    COLOUR and TYPE: near-black ground, white ink, teal accent; Geist + Geist Mono labels
    LAYOUT: one centred column: header with avatar, bio, chips, brand groups of ad cards, footer */
-:root{color-scheme:dark;--bg:#09090b;--ink:#fafafa;--mute:#a1a1aa;--dim:#71717a;--line:#27272a;--card:#111113;--acc:#2dd4bf;--sh:rgba(0,0,0,.6)}
+:root{color-scheme:dark;--bg:#09090b;--ink:#fafafa;--mute:#a1a1aa;--dim:#71717a;--line:#27272a;--card:#111113;--acc:#ff2b2b;--sh:rgba(0,0,0,.6)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:radial-gradient(1200px 600px at 50% -200px,#0f2a27 0,transparent 70%),var(--bg);color:var(--ink);font:15px/1.65 Geist,Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -200px,#2e0b0b 0,transparent 70%),var(--bg);color:var(--ink);font:15px/1.65 Geist,Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.1;text-wrap:balance;margin:0;font-weight:700}
 a{color:inherit}
 .mono{font-family:"Geist Mono",ui-monospace,monospace}
@@ -28,7 +28,8 @@ a{color:inherit}
 <style>
 .head{padding-top:clamp(44px,8vw,96px)}
 .who{display:flex;gap:clamp(16px,3vw,28px);align-items:center}
-.av{flex:none;width:clamp(76px,12vw,112px);aspect-ratio:1;border-radius:18px;background:linear-gradient(145deg,#1d3b37,#0c1615);border:1px solid var(--line);display:grid;place-items:center;font:700 clamp(26px,4vw,36px) Geist;color:var(--acc);box-shadow:0 18px 30px -16px var(--sh)}
+.av{flex:none;width:clamp(76px,12vw,112px);aspect-ratio:1;border-radius:18px;background:#1a0a0a;overflow:hidden;border:1px solid var(--line);display:grid;place-items:center;font:700 clamp(26px,4vw,36px) Geist;color:var(--acc);box-shadow:0 18px 30px -16px var(--sh)}
+.av img{width:100%;height:100%;object-fit:cover;display:block}
 .kick{font-size:11px;letter-spacing:.08em;color:var(--dim);display:flex;align-items:center;gap:8px;margin:0 0 6px}
 .kick i{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc)}
 .head h1{font-size:clamp(38px,7vw,60px);letter-spacing:-.03em;margin-bottom:14px}
@@ -45,7 +46,7 @@ a{color:inherit}
 </style>
 <header class="wrap head">
   <div class="who">
-    <div class="av">DR</div>
+    <div class="av"><img src="thumbs/dragos.jpg" alt="Dragos Rudencu" width="112" height="112"></div>
     <div>
       <p class="kick mono"><i></i>VIDEO EDITOR · AI VIDEO ADS</p>
       <h1>Dragos Rudencu</h1>
@@ -73,7 +74,7 @@ a{color:inherit}
 .brand h2{font-size:20px}
 .brand h2 small{display:block;font-size:13px;font-weight:500;color:var(--mute);margin-top:4px}
 .brand .r{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mute)}
-.tag{font-size:11px;padding:3px 9px;border-radius:999px;color:var(--acc);background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.3)}
+.tag{font-size:11px;padding:3px 9px;border-radius:999px;color:var(--acc);background:rgba(255,43,43,.12);border:1px solid rgba(255,43,43,.4)}
 .r a{text-decoration:none}.r a:hover{color:var(--ink)}
 .list{display:grid;gap:18px;perspective:1300px}
 .ad{position:relative;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:clamp(18px,3vw,28px);align-items:center;padding:clamp(12px,1.6vw,16px);padding-right:clamp(16px,3vw,28px);background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 26px 44px -30px var(--sh);transform-style:preserve-3d;transition:transform .2s ease-out;overflow:hidden}
@@ -101,7 +102,7 @@ a{color:inherit}
 .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
 .tabs button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:#18181b;color:var(--ink);font-size:13px;cursor:pointer;display:grid;place-items:center;line-height:1.15;padding:4px}
 .tabs button small{font-size:10px;color:var(--dim)}
-.tabs button[aria-pressed=true]{border-color:var(--acc);color:var(--acc);background:rgba(45,212,191,.08)}
+.tabs button[aria-pressed=true]{border-color:var(--acc);color:var(--acc);background:rgba(255,43,43,.1)}
 .tabs button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .hooks li{cursor:pointer}.hooks li.on{border-color:var(--acc)}
 .ad{grid-template-columns:minmax(0,230px) minmax(0,1fr);align-items:start}
