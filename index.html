@@ -115,7 +115,7 @@ a{color:inherit}
   </div>
   <div class="list">
     <article class="ad tilt">
-      <div class="pl" data-ad="keeps-ad1"><figure class="th"><video playsinline controls preload="none" poster="posters/keeps-ad1-h1.jpg" src="videos/keeps-ad1-h1.mp4" aria-label="Keeps Ad 1 video"></video></figure><div class="tabs" role="group" aria-label="Choose a hook"><button type="button" class="mono" data-h="1" aria-pressed="true">H1<small>0:45</small></button><button type="button" class="mono" data-h="2" aria-pressed="false">H2<small>0:45</small></button><button type="button" class="mono" data-h="3" aria-pressed="false">H3<small>0:45</small></button></div></div>
+      <div class="pl" data-ad="keeps-ad1"><figure class="th"><video playsinline controls preload="none" poster="thumbs/keeps-ad1-h1.jpg" src="videos/keeps-ad1-h1.mp4" aria-label="Keeps Ad 1 video"></video></figure><div class="tabs" role="group" aria-label="Choose a hook"><button type="button" class="mono" data-h="1" aria-pressed="true">H1<small>0:45</small></button><button type="button" class="mono" data-h="2" aria-pressed="false">H2<small>0:45</small></button><button type="button" class="mono" data-h="3" aria-pressed="false">H3<small>0:45</small></button></div></div>
       <div class="body">
         <h3>"I'm your dick. We need to talk."</h3>
         <p class="meta">Edit · AI video · 9:16 · animated character · burned-in captions</p>
@@ -128,7 +128,7 @@ a{color:inherit}
       </div>
     </article>
     <article class="ad tilt">
-      <div class="pl" data-ad="keeps-ad2"><figure class="th"><video playsinline controls preload="none" poster="posters/keeps-ad2-h1.jpg" src="videos/keeps-ad2-h1.mp4" aria-label="Keeps Ad 2 video"></video></figure><div class="tabs" role="group" aria-label="Choose a hook"><button type="button" class="mono" data-h="1" aria-pressed="true">H1<small>1:08</small></button><button type="button" class="mono" data-h="2" aria-pressed="false">H2<small>1:09</small></button><button type="button" class="mono" data-h="3" aria-pressed="false">H3<small>1:05</small></button></div></div>
+      <div class="pl" data-ad="keeps-ad2"><figure class="th"><video playsinline controls preload="none" poster="thumbs/keeps-ad2-h1.jpg" src="videos/keeps-ad2-h1.mp4" aria-label="Keeps Ad 2 video"></video></figure><div class="tabs" role="group" aria-label="Choose a hook"><button type="button" class="mono" data-h="1" aria-pressed="true">H1<small>1:08</small></button><button type="button" class="mono" data-h="2" aria-pressed="false">H2<small>1:09</small></button><button type="button" class="mono" data-h="3" aria-pressed="false">H3<small>1:05</small></button></div></div>
       <div class="body">
         <h3>The talk at the mirror</h3>
         <p class="meta">Edit · AI video · 9:16 · animated story · burned-in captions</p>
@@ -148,7 +148,7 @@ a{color:inherit}
   </div>
   <div class="list">
     <article class="ad tilt">
-      <div class="pl" data-ad="arivia-ad3"><figure class="th"><video playsinline controls preload="none" poster="posters/arivia-ad3-h1.jpg" src="videos/arivia-ad3-h1.mp4" aria-label="Arivia Ad 3 video"></video></figure><div class="tabs" role="group" aria-label="Choose a hook"><button type="button" class="mono" data-h="1" aria-pressed="true">H1<small>1:12</small></button><button type="button" class="mono" data-h="2" aria-pressed="false">H2<small>1:12</small></button><button type="button" class="mono" data-h="3" aria-pressed="false">H3<small>1:11</small></button></div></div>
+      <div class="pl" data-ad="arivia-ad3"><figure class="th"><video playsinline controls preload="none" poster="thumbs/arivia-ad3-h1.jpg" src="videos/arivia-ad3-h1.mp4" aria-label="Arivia Ad 3 video"></video></figure><div class="tabs" role="group" aria-label="Choose a hook"><button type="button" class="mono" data-h="1" aria-pressed="true">H1<small>1:12</small></button><button type="button" class="mono" data-h="2" aria-pressed="false">H2<small>1:12</small></button><button type="button" class="mono" data-h="3" aria-pressed="false">H3<small>1:11</small></button></div></div>
       <div class="body">
         <h3>The mold behind your shower</h3>
         <p class="meta">Edit · AI video · 9:16 · voiceover-led · one of my first ads</p>
@@ -179,7 +179,7 @@ a{color:inherit}
   for(const pl of document.querySelectorAll('.pl')){
     const v=pl.querySelector('video'),ad=pl.dataset.ad,card=pl.closest('.ad'),btns=[...pl.querySelectorAll('.tabs button')],lis=[...card.querySelectorAll('.hooks li')];
     const pick=h=>{for(const b of btns)b.setAttribute('aria-pressed',b.dataset.h==h);for(const l of lis)l.classList.toggle('on',l.dataset.h==h);
-      v.poster=`posters/${ad}-h${h}.jpg`;v.src=`videos/${ad}-h${h}.mp4`;v.load();v.play().catch(()=>{})};
+      v.poster=`thumbs/${ad}-h${h}.jpg`;v.src=`videos/${ad}-h${h}.mp4`;v.load();v.play().catch(()=>{})};
     for(const b of btns)b.addEventListener('click',()=>pick(b.dataset.h));
     for(const l of lis)l.addEventListener('click',()=>pick(l.dataset.h));
     v.addEventListener('play',()=>{card.classList.add('playing');card.style.transform='';for(const o of document.querySelectorAll('video'))if(o!==v)o.pause()});
